@@ -1,0 +1,10 @@
+# name  eyeX eyeY eyeZ  pitch yaw  light(R|G|F)  rain(L|H)  umbrella(0|1|2)  ending(0|1)  [hud(0|1)]
+01_street_wide      -650 -640 175   -2  16   R L 0 0
+02_shop_front        650  880 175    6 -90   G H 0 0
+03_crosswalk_green   -40 -560 175    2  80   G H 2 0
+04_crosswalk_red     -40 -560 175    2  80   R L 1 0
+05_ending_caption    -40  640 175    3 -70   G H 2 1
+06_inside_shop       940 -820 178   -6 -150  R H 0 0
+07_stand_prompt      840 -560 175  -33 -100  R L 0 0 1
+08_framed_awning     720 -640 168    4  12   G H 2 0
+09_framed_door       980 -790 170   -2 -160  R H 0 0

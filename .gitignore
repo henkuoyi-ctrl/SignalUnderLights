@@ -1,0 +1,16 @@
+# Unreal generated
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+.vs/
+*.sln
+*.slnx
+*.VC.db
+*.VC.opendb
+*.suo
+
+# staged / backup
+_backup/
+github-core/
