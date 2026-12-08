@@ -4,6 +4,13 @@ A small, readable rainy-night intersection in **Unreal Engine 5.8 (C++)**. Walk 
 
 雨夜的一个小路口。拿伞、等绿灯过街，或进店躲雨。没有失败，没有任务。
 
+## Portfolio status / 作品集状态
+
+**Conditional / 有条件.** This is a **UE5 C++ systems slice** you can show for code and gameplay systems. **Art does not pass** the author's bar vs 《打烊前》 / collected refs — do **not** treat it as an aesthetic portfolio piece, and do **not** claim that all three aesthetic checks passed or that the piece is 够格.
+
+Public screenshots are pruned to the two strongest frames only: `docs/shots/02_shop_front.png`, `docs/shots/05_ending_caption.png`. Interior / stand / empty-street frames were removed from the public page. See `docs/作品集条目.md`.
+
+
 ## Controls / 操作
 
 | Key | Action |
